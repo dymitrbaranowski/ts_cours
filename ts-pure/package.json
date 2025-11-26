@@ -1,0 +1,19 @@
+{
+  "name": "01-introduction-setup",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc ",
+    "start": "ts-node  02-basic-types/01-primitive-types.ts"
+  },
+  "devDependencies": {
+    "ts-node": "^10.8.2",
+    "typescript": "^5.9.3"
+  },
+  "compilerOptions": {
+    "esModuleInterop": true
+  }
+}
