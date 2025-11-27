@@ -46,7 +46,7 @@
     "moduleDetection": "force",
     "skipLibCheck": true
   },
-  "include": ["./**/*"],
+  "include": ["**/*.ts"],
   "exclude": ["node_modules", "**/*.spec.ts", "./dist/**/*"],
   "ts-node": {
     "esm": true,
